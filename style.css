@@ -138,6 +138,13 @@ body {
   align-items: center;
   justify-content: center;
   color: var(--muted);
+  overflow: hidden;
+}
+
+.photo-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
 
 .section {
@@ -160,19 +167,22 @@ body {
   gap: 1.5rem;
 }
 
-.about-card {
+.about-card,
+.project-card {
   background: var(--card);
   border: 1px solid var(--border);
   border-radius: 12px;
   padding: 1.75rem;
 }
 
-.about-card h3 {
+.about-card h3,
+.project-card h3 {
   margin-bottom: 0.75rem;
   font-size: 1.2rem;
 }
 
-.about-card p {
+.about-card p,
+.project-card p {
   color: var(--muted);
 }
 
@@ -192,6 +202,35 @@ body {
   font-weight: 500;
 }
 
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.project-meta {
+  color: #93c5fd;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.project-link {
+  margin-top: auto;
+  color: var(--blue);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.project-link:hover {
+  text-decoration: underline;
+}
+
 @media (max-width: 768px) {
   .nav-content {
     flex-direction: column;
@@ -199,7 +238,8 @@ body {
   }
 
   .hero-grid,
-  .about-grid {
+  .about-grid,
+  .projects-grid {
     grid-template-columns: 1fr;
   }
 
