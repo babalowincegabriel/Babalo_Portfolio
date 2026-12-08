@@ -231,6 +231,52 @@ body {
   text-decoration: underline;
 }
 
+.contact-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 1.75rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.contact-card p {
+  color: var(--muted);
+  max-width: 520px;
+}
+
+.contact-links {
+  display: flex;
+  gap: 0.75rem;
+  flex-shrink: 0;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid var(--blue);
+  color: #93c5fd;
+}
+
+.btn-outline:hover {
+  background: rgba(59, 130, 246, 0.15);
+}
+
+.footer {
+  border-top: 1px solid var(--border);
+  padding: 1.5rem 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
 @media (max-width: 768px) {
   .nav-content {
     flex-direction: column;
