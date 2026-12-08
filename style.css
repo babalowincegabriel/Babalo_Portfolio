@@ -322,4 +322,33 @@ body {
   border-color: var(--blue);
   }
 
+  html {
+  scroll-behavior: smooth;
+}
+
+.section-title {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.4rem;
+}
+
+.section-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 48px;
+  height: 3px;
+  border-radius: 999px;
+  background: var(--blue);
+}
+
+.project-card:hover {
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(59, 130, 246, 0.25);
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
 }
