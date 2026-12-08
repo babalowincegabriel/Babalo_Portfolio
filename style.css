@@ -296,4 +296,16 @@ body {
   .subtitle {
     margin: 0 auto 1.5rem;
   }
+
+  .contact-card,
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contact-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
 }
