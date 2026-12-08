@@ -311,4 +311,15 @@ body {
   max-width: 460px;
   } 
 
+  .about-card,
+  .project-card,
+  .btn {
+  transition: transform 0.15s ease, border-color 0.15s ease, background 0.15s ease;
+  }
+
+  .project-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--blue);
+  }
+
 }
