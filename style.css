@@ -515,7 +515,6 @@ body {
   padding: 1.5px;
   background: conic-gradient(from var(--wg-angle), #3b82f6, #22d3ee, #a78bfa, #3b82f6);
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
-  -webkit-mask-composite: xor;
   mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0);
   animation: wgSpin 6s linear infinite;
   pointer-events: none;
@@ -726,4 +725,26 @@ main,
 footer {
   position: relative;
   z-index: 1;
+}
+
+.wg-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: #071324;
+  color: #e6f1ff;
+  overflow: hidden;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+main img,
+section img,
+.about-img,
+.about-photo,
+.profile-img,
+.project-card img,
+.cert-card img {
+  position: relative;
+  z-index: 3;
+  background-color: #0b192c;
 }
